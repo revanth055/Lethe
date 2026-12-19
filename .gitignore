@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dashboard/node_modules/
+dashboard/dist/
+.env
+.lethe-audit.jsonl
+*.sqlite
+*.db
+*.log
+03-lethe.md
+lethe-mvp.zip

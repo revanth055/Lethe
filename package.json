@@ -1,0 +1,32 @@
+{
+  "name": "lethe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An agent memory store with consent, retention rules, and verified erasure across every copy.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "server": "tsx src/server/cli.ts",
+    "demo": "tsx examples/erasure-receipt-demo.ts",
+    "verify:audit": "tsx src/audit/verifyCli.ts",
+    "dashboard:dev": "npm --prefix dashboard run dev",
+    "dashboard:build": "npm --prefix dashboard run build"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
